@@ -1,0 +1,32 @@
+{
+  "name": "@local/dsh-td-tweak",
+  "version": "0.3.1",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "CSS-only tweak for dsh-thoughtdag: compacts the 对话|思维图 pill, pins it left next to the app menu, keeps it visible in both views (hides the SPA's in-canvas duplicate), and inverts it against the canvas while the map is open.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orphiczhou/dsh-td-tweak.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
